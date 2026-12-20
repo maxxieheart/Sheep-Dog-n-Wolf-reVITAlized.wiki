@@ -1,0 +1,1 @@
+*Sheep, Dog 'n' Wolf reVITAlized is an unofficial, non-commercial port. It contains no game data: you need your own copy of the PC game. Not affiliated with or endorsed by Infogrames, Atari, Warner Bros. or Sony.*
