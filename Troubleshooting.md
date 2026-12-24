@@ -66,3 +66,8 @@ For the curious, and for anyone who meets something like them:
   waits for it.
 - **Crash in bonus level B1 with the slingshot.** A short, weak pull made a number too large for its type; it wrapped
   round and read outside a table. It is now kept in range.
+- **Crash when a mod removed an object** (fixed in 1.3). The level stopped loading the rest of its models after a
+  removed one, and objects that pointed at the removed one used it without a check. Removed objects are now skipped,
+  and one that something still needs is kept out of the world instead.
+- **Crash at a geyser in Level 7** (fixed in 1.3). A lettuce or a sheep falling into an always-running jet made the
+  geyser look at a passenger that was not there: a mistake already in the original PC game.

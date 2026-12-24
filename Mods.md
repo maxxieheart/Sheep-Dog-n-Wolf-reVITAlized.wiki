@@ -51,7 +51,7 @@ The port supports sdw-decomp's level patch lines in two stages:
 | `<res> pos / move / rot ...` | place, move or turn an object |
 | `<res> model <res>` | show another model of the same level |
 | `<res> prop <NAME> <value>` | change an object's setting (for example a signpost's `TEXTNUM`) |
-| `<res> remove` | leave the object out |
+| `<res> remove` | leave the object out. One that others still need (a switch's gate, an actor of a cut-scene) leaves the world but stays known to them; Ralph cannot be removed (since 1.3; in 1.0 it crashed the level) |
 | `new <name> from <res>` | a copy of an object of the same level |
 | `text <class> "..."` | a class's name and help text on the map screen |
 | `text <class> <n> "..."` | a sign's text |
